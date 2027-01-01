@@ -2,24 +2,18 @@
 
 人口ピラミッド作成アプリ「PoPuP」の配布サイトです。
 
-> ## お知らせ：デスクトップ版（macOS / Windows）の配布を 2026年12月31日に終了します
+> ## お知らせ：デスクトップ版（macOS / Windows）の配布は 2026年12月31日に終了しました
 >
-> iOS版の開発に注力するため、macOS版・Windows版の配布を **2026年12月31日をもって終了** します。
+> iOS版の開発に注力するため、macOS版・Windows版の配布を **2026年12月31日をもって終了** しました。
 >
-> - **12月31日までは、[Releases](https://github.com/yoshihito-tsuji/popup-releases/releases)
->   ページからこれまでどおりダウンロードできます**
-> - **すでにインストール済みの方は、終了後もそのままお使いいただけます。**
+> - **すでにインストール済みの方は、そのままお使いいただけます。**
 >   アプリは手元で動作し、インターネット接続を必要としません
-> - 再インストールが必要になりそうな方は、**12月31日までにファイルを保存**しておいてください
-> - **iOS版（iPhone / iPad）は引き続き App Store で公開しています**
+> - **iOS版（iPhone / iPad）と Android版は、引き続き公開しています**
 
 ## ダウンロード
 
-[Releases](https://github.com/yoshihito-tsuji/popup-releases/releases) ページからダウンロードできます。
-
-## iOS版
-
-[App Store](https://apps.apple.com/jp/app/id6758370738) からダウンロードできます。
+- iPhone / iPad: [App Store](https://apps.apple.com/jp/app/id6758370738)
+- Android: [Google Play](https://play.google.com/store/apps/details?id=jp.tsujilab.popup)
 
 ## ライセンス
 
